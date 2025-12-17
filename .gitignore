@@ -1,0 +1,38 @@
+# Maven build output
+/target/
+
+# Eclipse/IntelliJ IDEA project files
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compiled class files
+*.class
+
+# Package files
+dependency-reduced-pom.xml
+
+# Other
+*.swp
+*.swo
+
+# Test output
+/test-classes/
+
+# Generated sources
+/generated-sources/
+/generated-test-sources/
+
+# Maven archiver
+/maven-archiver/
+/maven-status/
+
